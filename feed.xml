@@ -4,10 +4,17 @@
     <title>Home Assistant &amp; Local Smart Home Hub</title>
     <link>https://jibranpcccc.github.io/smart-home-homeassistant-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:37:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:17:18 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/smart-home-homeassistant-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/raspberry_pi Edge Compute &amp; SBC Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/raspberry_pi/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/smart-home-homeassistant-hub/#home-assistant-local-smart-home-hub-reddit-11-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:17:18 GMT</pubDate>
+      <description>Newly verified community added to Home Assistant &amp; Local Smart Home Hub: Raspberry Pi single board computers, GPIO interfaces, Pi-hole DNS sinks, and edge Home Assistant hubs.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/esp32 High-Performance IoT Firmware (Reddit)</title>
       <link>https://www.reddit.com/r/esp32/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/smart-home-homeassistant-hub/#home-assistant-local-smart-home-hub-reddit-10-2026-11-29</guid>
@@ -173,13 +180,6 @@
       <link>https://www.reddit.com/r/science/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/smart-home-homeassistant-hub/#smart-home-homeassistant-hub-reddit-20261005-1-2026-10-31</guid>
       <pubDate>Sat, 31 Oct 2026 06:55:10 GMT</pubDate>
-      <description>Newly verified community added to Home Assistant &amp; Local Smart Home Hub: Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/science Academic Research (Reddit)</title>
-      <link>https://www.reddit.com/r/science/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/smart-home-homeassistant-hub/#smart-home-homeassistant-hub-reddit-20261005-1-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 06:02:57 GMT</pubDate>
       <description>Newly verified community added to Home Assistant &amp; Local Smart Home Hub: Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.</description>
     </item>
   </channel>
