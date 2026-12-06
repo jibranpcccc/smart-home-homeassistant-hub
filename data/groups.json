@@ -1,5 +1,24 @@
 [
   {
+    "id": "home-assistant-local-smart-home-hub-reddit-13",
+    "title": "r/docker Containerized Home Servers",
+    "platform": "Reddit",
+    "category": "Docker",
+    "memberCount": "210,000+ members",
+    "description": "Docker Compose templates, container networking, persistent volume mounts, and automated updates.",
+    "joinUrl": "https://www.reddit.com/r/docker/",
+    "tags": [
+      "docker",
+      "compose",
+      "containers",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "home-assistant-local-smart-home-hub-reddit-12",
     "title": "r/linux Embedded Systems & Kernels",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -606,24 +625,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "home-assistant-local-smart-home-hub-reddit-13",
-    "title": "r/docker Containerized Home Servers",
-    "platform": "Reddit",
-    "category": "Docker",
-    "memberCount": "210,000+ members",
-    "description": "Docker Compose templates, container networking, persistent volume mounts, and automated updates.",
-    "joinUrl": "https://www.reddit.com/r/docker/",
-    "tags": [
-      "docker",
-      "compose",
-      "containers",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "home-assistant-local-smart-home-hub-reddit-14",
