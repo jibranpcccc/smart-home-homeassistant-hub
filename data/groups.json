@@ -1,5 +1,24 @@
 [
   {
+    "id": "home-assistant-local-smart-home-hub-reddit-14",
+    "title": "r/Python Home Assistant Scripting",
+    "platform": "Reddit",
+    "category": "Python",
+    "memberCount": "1,250,000+ members",
+    "description": "Developing custom Python components, AppDaemon scripts, and async API bridges for Home Assistant.",
+    "joinUrl": "https://www.reddit.com/r/Python/",
+    "tags": [
+      "python",
+      "appdaemon",
+      "scripting",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "home-assistant-local-smart-home-hub-reddit-13",
     "title": "r/docker Containerized Home Servers",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -625,24 +644,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "home-assistant-local-smart-home-hub-reddit-14",
-    "title": "r/Python Home Assistant Scripting",
-    "platform": "Reddit",
-    "category": "Python",
-    "memberCount": "1,250,000+ members",
-    "description": "Developing custom Python components, AppDaemon scripts, and async API bridges for Home Assistant.",
-    "joinUrl": "https://www.reddit.com/r/Python/",
-    "tags": [
-      "python",
-      "appdaemon",
-      "scripting",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "home-assistant-local-smart-home-hub-discord-15",
