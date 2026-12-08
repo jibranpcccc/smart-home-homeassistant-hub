@@ -1,5 +1,23 @@
 [
   {
+    "id": "home-assistant-local-smart-home-hub-discord-15",
+    "title": "Python Developers Official Discord",
+    "platform": "Discord",
+    "category": "Python",
+    "memberCount": "430,000+ members",
+    "description": "Real-time help with Python coding, automation scripts, and asynchronous event loops.",
+    "joinUrl": "https://discord.gg/python",
+    "tags": [
+      "python",
+      "asyncio",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "home-assistant-local-smart-home-hub-reddit-14",
     "title": "r/Python Home Assistant Scripting",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -644,23 +662,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "home-assistant-local-smart-home-hub-discord-15",
-    "title": "Python Developers Official Discord",
-    "platform": "Discord",
-    "category": "Python",
-    "memberCount": "430,000+ members",
-    "description": "Real-time help with Python coding, automation scripts, and asynchronous event loops.",
-    "joinUrl": "https://discord.gg/python",
-    "tags": [
-      "python",
-      "asyncio",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "home-assistant-local-smart-home-hub-telegram-16",
