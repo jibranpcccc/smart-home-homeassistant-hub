@@ -1,5 +1,23 @@
 [
   {
+    "id": "home-assistant-local-smart-home-hub-discord-17",
+    "title": "The Programmer's Hangout Discord",
+    "platform": "Discord",
+    "category": "Software",
+    "memberCount": "220,000+ members",
+    "description": "Large multi-language software engineering Discord covering algorithms, embedded code, and automation.",
+    "joinUrl": "https://discord.gg/programming",
+    "tags": [
+      "programming",
+      "embedded",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "home-assistant-local-smart-home-hub-telegram-16",
     "title": "Python Automation Scripts Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -680,23 +698,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "home-assistant-local-smart-home-hub-discord-17",
-    "title": "The Programmer's Hangout Discord",
-    "platform": "Discord",
-    "category": "Software",
-    "memberCount": "220,000+ members",
-    "description": "Large multi-language software engineering Discord covering algorithms, embedded code, and automation.",
-    "joinUrl": "https://discord.gg/programming",
-    "tags": [
-      "programming",
-      "embedded",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "home-assistant-local-smart-home-hub-reddit-18",
